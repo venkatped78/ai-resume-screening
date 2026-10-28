@@ -99,8 +99,5 @@ streamlit run app.py
 
 ---
 
-## 🏁 License
-
-MIT License – feel free to use and customize this for your business or learning projects.
 
 ---
